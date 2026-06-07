@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Completed construction projects by Burj Marsoos - Residential buildings, commercial complexes, and infrastructure projects in Afghanistan"
+        />
+        <meta
+            name="keywords"
+            content="construction projects, completed buildings, portfolio, construction gallery, Afghanistan"
+        />
+        <title>Our Projects | Burj Marsoos - Construction Corporation</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="icon" href="images/favicon.png" />
+    </head>
+    <body>
+        <!-- ========== HEADER (SAME AS INDEX.HTML) ========== -->
+        <header>
+            <div class="container">
+                <div class="logo">
+                    <img
+                        src="images/logo.png"
+                        alt="Company Logo"
+                        class="logo-img"
+                        onerror="this.style.display = 'none'"
+                    />
+                    <span class="logo-text">Burj Marsoos</span>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+
+                <!-- Navigation -->
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li>
+                            <a href="projects.html" class="active">Projects</a>
+                        </li>
+                        <li><a href="compliance.html">Compliance</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- ========== MAIN CONTENT (PROJECTS PAGE SPECIFIC) ========== -->
+        <main>
+            <!-- Page Header -->
+            <section class="page-header">
+                <div class="container">
+                    <h1>Our Completed Projects</h1>
+                    <p>Showcasing our quality workmanship across Afghanistan</p>
+                </div>
+            </section>
+
+            <!-- Project Filter Tabs -->
+            <section class="section">
+                <div class="container">
+                    <div class="filter-tabs">
+                        <button class="filter-btn active" data-filter="all">
+                            All Projects
+                        </button>
+                        <button class="filter-btn" data-filter="residential">
+                            Residential
+                        </button>
+                        <button class="filter-btn" data-filter="commercial">
+                            Commercial
+                        </button>
+                        <button class="filter-btn" data-filter="infrastructure">
+                            Infrastructure
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Gallery -->
+            <section class="section" style="padding-top: 0">
+                <div class="container">
+                    <div class="projects-grid" id="projectsGrid">
+                        <!-- Project 1 - Residential -->
+                        <div class="project-card" data-category="residential">
+                            <img
+                                src="images/project-residential-1.jpg"
+                                alt="Modern Residential Building"
+                                class="project-img"
+                            />
+                            <div class="project-info">
+                                <h3>Modern Residential Complex</h3>
+                                <p>Kabul, Afghanistan</p>
+                                <p class="project-desc">
+                                    12-unit modern apartment building with full
+                                    amenities and green spaces.
+                                </p>
+                                <span class="project-year">2025</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 2 - Commercial -->
+                        <div class="project-card" data-category="commercial">
+                            <img
+                                src="images/project-commercial-1.jpg"
+                                alt="Commercial Office Building"
+                                class="project-img"
+                            />
+                            <div class="project-info">
+                                <h3>Business Tower</h3>
+                                <p>Herat, Afghanistan</p>
+                                <p class="project-desc">
+                                    5-story commercial office building with
+                                    modern facilities.
+                                </p>
+                                <span class="project-year">2025</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 3 - Residential -->
+                        <div class="project-card" data-category="residential">
+                            <img
+                                src="images/project-residential-2.jpg"
+                                alt="Luxury Villa"
+                                class="project-img"
+                            />
+                            <div class="project-info">
+                                <h3>Luxury Villa Estate</h3>
+                                <p>Mazar-i-Sharif, Afghanistan</p>
+                                <p class="project-desc">
+                                    High-end private villa with premium finishes
+                                    and landscaping.
+                                </p>
+                                <span class="project-year">2024</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 4 - Infrastructure -->
+                        <div
+                            class="project-card"
+                            data-category="infrastructure"
+                        >
+                            <img
+                                src="images/project-infrastructure-1.jpg"
+                                alt="Road Construction"
+                                class="project-img"
+                            />
+                            <div class="project-info">
+                                <h3>Highway Expansion Project</h3>
+                                <p>Kabul - Jalalabad Road</p>
+                                <p class="project-desc">
+                                    15km road expansion with modern safety
+                                    features.
+                                </p>
+                                <span class="project-year">2024</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 5 - Commercial -->
+                        <div class="project-card" data-category="commercial">
+                            <img
+                                src="images/project-commercial-2.jpg"
+                                alt="Shopping Mall"
+                                class="project-img"
+                            />
+                            <div class="project-info">
+                                <h3>City Center Mall</h3>
+                                <p>Kandahar, Afghanistan</p>
+                                <p class="project-desc">
+                                    Large shopping complex with 50+ retail
+                                    spaces.
+                                </p>
+                                <span class="project-year">2024</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 6 - Residential -->
+                        <div class="project-card" data-category="residential">
+                            <img
+                                src="images/project-residential-3.jpg"
+                                alt="Housing Development"
+                                class="project-img"
+                            />
+                            <div class="project-info">
+                                <h3>Gulshan Housing Scheme</h3>
+                                <p>Kabul, Afghanistan</p>
+                                <p class="project-desc">
+                                    50-unit affordable housing development.
+                                </p>
+                                <span class="project-year">2023</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 7 - Infrastructure -->
+                        <div
+                            class="project-card"
+                            data-category="infrastructure"
+                        >
+                            <img
+                                src="images/project-infrastructure-2.jpg"
+                                alt="Bridge Construction"
+                                class="project-img"
+                            />
+                            <div class="project-info">
+                                <h3>Panjshir River Bridge</h3>
+                                <p>Panjshir, Afghanistan</p>
+                                <p class="project-desc">
+                                    Modern concrete bridge connecting remote
+                                    communities.
+                                </p>
+                                <span class="project-year">2023</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 8 - Commercial -->
+                        <div class="project-card" data-category="commercial">
+                            <img
+                                src="images/project-commercial-3.jpg"
+                                alt="Hotel Construction"
+                                class="project-img"
+                            />
+                            <div class="project-info">
+                                <h3>Grand Hotel</h3>
+                                <p>Balkh, Afghanistan</p>
+                                <p class="project-desc">
+                                    4-star hotel with 100 rooms and conference
+                                    facilities.
+                                </p>
+                                <span class="project-year">2023</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 9 - Infrastructure -->
+                        <div
+                            class="project-card"
+                            data-category="infrastructure"
+                        >
+                            <img
+                                src="images/project-infrastructure-3.jpg"
+                                alt="Water Supply Project"
+                                class="project-img"
+                            />
+                            <div class="project-info">
+                                <h3>Water Treatment Facility</h3>
+                                <p>Nangarhar, Afghanistan</p>
+                                <p class="project-desc">
+                                    Clean water supply system serving 50,000+
+                                    residents.
+                                </p>
+                                <span class="project-year">2022</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="section bg-light" style="text-align: center">
+                <div class="container">
+                    <h2>Have a Project in Mind?</h2>
+                    <p>
+                        Contact us to discuss your construction needs. We offer
+                        free consultations and quotes.
+                    </p>
+                    <a
+                        href="contact.html"
+                        class="btn btn-primary"
+                        style="margin-top: 20px"
+                        >Request a Quote</a
+                    >
+                </div>
+            </section>
+        </main>
+
+        <!-- ========== FOOTER (SAME AS INDEX.HTML) ========== -->
+        <footer>
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h3>Burj Marsoos</h3>
+                        <p>
+                            Government registered construction corporation
+                            building Afghanistan's future.
+                        </p>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="projects.html">Projects</a></li>
+                            <li><a href="compliance.html">Compliance</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Contact</h3>
+                        <p>📞 +93 XX XXX XXXX</p>
+                        <p>✉️ info@burjmarsoos.af</p>
+                        <p>📍 Kabul, Afghanistan</p>
+                    </div>
+                    <div class="footer-col">
+                        <h3>License</h3>
+                        <p>Reg No: [INSERT NUMBER]</p>
+                        <p>Tax ID: [INSERT NUMBER]</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Burj Marsoos. All rights reserved.</p>
+                    <p style="font-size: 0.8rem; margin-top: 10px">
+                        Website Developed by
+                        <strong style="color: #e67e22"
+                            >Noorullah Noori - 0775382538</strong
+                        >
+                        | Professional Web Developer
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>
